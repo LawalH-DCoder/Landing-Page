@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luminary</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="/" class="logo">Luminary</a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle-label">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-menu-icon lucide-menu"
+          >
+            <path d="M4 5h16" />
+            <path d="M4 12h16" />
+            <path d="M4 19h16" />
+          </svg>
+        </label>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#features" class="nav__link">Features</a>
+            </li>
+            <li class="nav__item">
+              <a href="#testimonials" class="nav__link">Reviews</a>
+            </li>
+            <li class="nav__item">
+              <a href="#company" class="nav__link">Company</a>
+            </li>
+            <li class="nav__item">
+              <button class="btn btn--ink">GET STARTED</button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero__gridlines"></div>
+        <div class="container hero__content">
+          <div class="hero__badge">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-dot-icon lucide-dot"
+            >
+              <circle cx="12.1" cy="12.1" r="1" /></svg
+            >Now in Public Beta
+          </div>
+
+          <h1 class="hero__title">
+            Work at the <br />speed of
+            <span class="hero__highlight typing">
+              <span>t</span>
+              <span>h</span>
+              <span>o</span>
+              <span>u</span>
+              <span>g</span>
+              <span>h</span>
+              <span>t</span>
+            </span>
+          </h1>
+
+          <p class="hero__description">
+            Luminary brings intelligence, clarity, and flow to your team's work.
+            Stop juggling tools — start building what matters.
+          </p>
+
+          <div class="hero__actions">
+            <button class="btn btn--ink">
+              Start for free
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="21"
+                height="21"
+                viewBox="0 0 21 21"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-right-icon lucide-arrow-right"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </button>
+            <button class="btn btn--secondary">See how it works</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <div class="container features__content">
+          <div class="section-header">
+            <h2 class="section-title">Features</h2>
+            <p class="section-subtitle">
+              Everything your team needs, nothing it doesn't
+            </p>
+            <p class="section-description">
+              Purpose-built tools that remove friction and keep you in the zone.
+            </p>
+          </div>
+
+          <div class="features__grid">
+            <div class="feature-card">
+              <div class="feature-card__icon">⚡</div>
+              <h3 class="feature-card__title">Instant Automation</h3>
+              <p class="feature-card__description">
+                Set up powerful workflows in seconds. No code, no complexity —
+                just results that run themselves while you focus on bigger
+                things.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-card__icon">🔮</div>
+              <h3 class="feature-card__title">Smart Insights</h3>
+              <p class="feature-card__description">
+                Surface patterns you'd never find manually. Our AI engine reads
+                across your entire workspace and surfaces exactly what you need.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-card__icon">🤝</div>
+              <h3 class="feature-card__title">Real-time Collaboration</h3>
+              <p class="feature-card__description">
+                Work alongside your team as if you're in the same room. Live
+                cursors, comments, and presence make async feel synchronous.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="testimonials">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Testimonials</h2>
+            <p class="section-subtitle">Trusted by teams <br />who move fast</p>
+            <p class="section-description">
+              Real words from real people — not a marketing team.
+            </p>
+          </div>
+
+          <div class="testimonials__grid">
+            <div class="testimonial-card">
+              <div class="testimonial-card__rating">★★★★★</div>
+
+              <blockquote class="testimonial-card__quote">
+                "Luminary cut our project review cycle from two weeks to three
+                days. I genuinely don't know how we shipped without it."
+              </blockquote>
+
+              <div class="testimonial-card__author">
+                <img
+                  src="./images/authorImage.jpg"
+                  alt="Sofia Keller"
+                  class="testimonial-card__avatar"
+                />
+                <div>
+                  <strong class="testimonial-card__name">Sofia Keller</strong>
+                  <p class="testimonial-card__role">Head of Product, Archaus</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-card__rating">★★★★★</div>
+
+              <blockquote class="testimonial-card__quote">
+                "Surface patterns you'd never find manually. Our AI engine reads
+                across your entire workspace and surfaces exactly what you
+                need."
+              </blockquote>
+
+              <div class="testimonial-card__author">
+                <img
+                  src="/images/authorImage.jpg"
+                  alt="Jonas Müller"
+                  class="testimonial-card__avatar"
+                />
+                <div>
+                  <strong class="testimonial-card__name">Jonas Müller</strong>
+                  <p class="testimonial-card__role">
+                    Engineering Lead, Vortex Labs
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-card__rating">★★★★★</div>
+
+              <blockquote class="testimonial-card__quote">
+                "I've tried every productivity tool out there. Luminary is the
+                first one I actually kept using past the first month."
+              </blockquote>
+
+              <div class="testimonial-card__author">
+                <img
+                  src="./images/authorImage.jpg"
+                  alt="Amara Patel"
+                  class="testimonial-card__avatar"
+                />
+                <div>
+                  <strong class="testimonial-card__name">Amara Patel</strong>
+                  <p class="testimonial-card__role">
+                    Founder, Greenfield Studio
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="company" class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <a href="/" class="logo">Luminary</a>
+          <p class="footer__description">
+            We're building the future of intelligent work — where tools get out
+            of your way and your best thinking can finally shine.
+          </p>
+        </div>
+
+        <nav class="footer__nav">
+          <div class="footer__column">
+            <h2 class="footer__heading">Product</h2>
+            <ul class="footer__list">
+              <li><a href="#">Features</a></li>
+              <li><a href="#">Pricing</a></li>
+              <li><a href="#">Changelog</a></li>
+              <li><a href="#">Roadmap</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__column">
+            <h2 class="footer__heading">Company</h2>
+            <ul class="footer__list">
+              <li><a href="#">About</a></li>
+              <li><a href="#">Blogs</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__column">
+            <h2 class="footer__heading">Legal</h2>
+            <ul class="footer__list">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+              <li><a href="#">Security</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer-bottom__text">
+          <p>© 2026 Luminary Inc. All rights reserved.</p>
+        </div>
+
+        <div class="footer-bottom__socials">
+          <a href="#" class="footer-bottom-socials__link">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-linkedin-icon lucide-linkedin"
+            >
+              <path
+                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+              />
+              <rect width="4" height="12" x="2" y="9" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a href="#" class="footer-bottom-socials__link">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-facebook-icon lucide-facebook"
+            >
+              <path
+                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+              />
+            </svg>
+          </a>
+          <a href="#" class="footer-bottom-socials__link">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-twitter-icon lucide-twitter"
+            >
+              <path
+                d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
